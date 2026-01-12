@@ -1,0 +1,622 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "achieve",
+      "meaning": "달성하다",
+      "level": 2,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 2,
+      "wrong_count": 1,
+      "created_at": "2026-01-11 21:51:54",
+      "updated_at": "2026-01-11 21:51:54"
+    },
+    {
+      "word": "advance",
+      "meaning": "발전하다, 전진하다",
+      "level": 2,
+      "tags": [
+        "exam"
+      ],
+      "favorite": true,
+      "correct_count": 2,
+      "wrong_count": 0,
+      "created_at": "2026-01-02 00:42:58",
+      "updated_at": "2026-01-03 21:07:14"
+    },
+    {
+      "word": "affect",
+      "meaning": "영향을 미치다",
+      "level": 2,
+      "tags": [
+        "exam"
+      ],
+      "favorite": false,
+      "correct_count": 5,
+      "wrong_count": 6,
+      "created_at": "2026-01-09 08:53:05",
+      "updated_at": "2026-01-12 01:23:20"
+    },
+    {
+      "word": "agree",
+      "meaning": "동의하다",
+      "level": 1,
+      "tags": [
+        "exam"
+      ],
+      "favorite": false,
+      "correct_count": 2,
+      "wrong_count": 0,
+      "created_at": "2026-01-01 21:21:29",
+      "updated_at": "2026-01-08 18:13:22"
+    },
+    {
+      "word": "appear",
+      "meaning": "나타나다",
+      "level": 1,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 0,
+      "created_at": "2026-01-10 11:00:39",
+      "updated_at": "2026-01-10 20:38:08"
+    },
+    {
+      "word": "approach",
+      "meaning": "접근하다; 접근",
+      "level": 2,
+      "tags": [],
+      "favorite": true,
+      "correct_count": 1,
+      "wrong_count": 2,
+      "created_at": "2026-01-10 13:50:57",
+      "updated_at": "2026-01-12 02:22:23"
+    },
+    {
+      "word": "arrange",
+      "meaning": "정리하다, 배열하다",
+      "level": 2,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 7,
+      "created_at": "2026-01-02 16:28:36",
+      "updated_at": "2026-01-12 01:23:20"
+    },
+    {
+      "word": "attempt",
+      "meaning": "시도하다; 시도",
+      "level": 3,
+      "tags": [
+        "daily"
+      ],
+      "favorite": false,
+      "correct_count": 4,
+      "wrong_count": 2,
+      "created_at": "2026-01-03 11:38:15",
+      "updated_at": "2026-01-11 09:59:00"
+    },
+    {
+      "word": "average",
+      "meaning": "평균의; 평균",
+      "level": 1,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 5,
+      "wrong_count": 4,
+      "created_at": "2026-01-10 18:24:07",
+      "updated_at": "2026-01-10 20:05:34"
+    },
+    {
+      "word": "benefit",
+      "meaning": "이익; 이롭다",
+      "level": 3,
+      "tags": [],
+      "favorite": true,
+      "correct_count": 4,
+      "wrong_count": 0,
+      "created_at": "2026-01-02 18:26:10",
+      "updated_at": "2026-01-10 21:17:44"
+    },
+    {
+      "word": "capture",
+      "meaning": "포착하다, 붙잡다",
+      "level": 3,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 3,
+      "wrong_count": 2,
+      "created_at": "2026-01-03 13:30:07",
+      "updated_at": "2026-01-05 14:52:05"
+    },
+    {
+      "word": "cause",
+      "meaning": "원인; 야기하다",
+      "level": 2,
+      "tags": [],
+      "favorite": true,
+      "correct_count": 1,
+      "wrong_count": 1,
+      "created_at": "2026-01-04 23:18:52",
+      "updated_at": "2026-01-11 18:19:10"
+    },
+    {
+      "word": "challenge",
+      "meaning": "도전; 도전하다",
+      "level": 2,
+      "tags": [
+        "daily",
+        "school"
+      ],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 0,
+      "created_at": "2026-01-04 14:24:32",
+      "updated_at": "2026-01-06 21:32:51"
+    },
+    {
+      "word": "choose",
+      "meaning": "선택하다",
+      "level": 1,
+      "tags": [
+        "daily"
+      ],
+      "favorite": false,
+      "correct_count": 2,
+      "wrong_count": 4,
+      "created_at": "2026-01-01 11:21:50",
+      "updated_at": "2026-01-07 11:41:23"
+    },
+    {
+      "word": "communicate",
+      "meaning": "소통하다",
+      "level": 3,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 2,
+      "wrong_count": 2,
+      "created_at": "2026-01-11 01:33:52",
+      "updated_at": "2026-01-11 23:04:54"
+    },
+    {
+      "word": "compare",
+      "meaning": "비교하다",
+      "level": 2,
+      "tags": [],
+      "favorite": true,
+      "correct_count": 5,
+      "wrong_count": 1,
+      "created_at": "2026-01-06 06:45:41",
+      "updated_at": "2026-01-09 02:57:17"
+    },
+    {
+      "word": "complete",
+      "meaning": "완성하다; 완전한",
+      "level": 1,
+      "tags": [
+        "exam"
+      ],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 4,
+      "created_at": "2026-01-09 13:49:02",
+      "updated_at": "2026-01-10 22:28:40"
+    },
+    {
+      "word": "confirm",
+      "meaning": "확인하다",
+      "level": 3,
+      "tags": [
+        "daily"
+      ],
+      "favorite": false,
+      "correct_count": 2,
+      "wrong_count": 3,
+      "created_at": "2026-01-03 04:05:13",
+      "updated_at": "2026-01-12 01:23:21"
+    },
+    {
+      "word": "consider",
+      "meaning": "고려하다",
+      "level": 2,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 5,
+      "wrong_count": 0,
+      "created_at": "2026-01-10 12:54:18",
+      "updated_at": "2026-01-10 16:52:52"
+    },
+    {
+      "word": "contribute",
+      "meaning": "기여하다",
+      "level": 3,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 1,
+      "created_at": "2026-01-10 18:18:05",
+      "updated_at": "2026-01-11 06:49:22"
+    },
+    {
+      "word": "create",
+      "meaning": "만들다",
+      "level": 1,
+      "tags": [
+        "daily"
+      ],
+      "favorite": true,
+      "correct_count": 2,
+      "wrong_count": 4,
+      "created_at": "2026-01-05 05:06:30",
+      "updated_at": "2026-01-05 22:06:51"
+    },
+    {
+      "word": "decide",
+      "meaning": "결정하다",
+      "level": 1,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 5,
+      "wrong_count": 2,
+      "created_at": "2026-01-08 03:45:30",
+      "updated_at": "2026-01-10 18:59:35"
+    },
+    {
+      "word": "develop",
+      "meaning": "발전시키다, 개발하다",
+      "level": 2,
+      "tags": [],
+      "favorite": true,
+      "correct_count": 5,
+      "wrong_count": 4,
+      "created_at": "2026-01-04 19:59:07",
+      "updated_at": "2026-01-08 00:14:03"
+    },
+    {
+      "word": "discover",
+      "meaning": "발견하다",
+      "level": 1,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 1,
+      "created_at": "2026-01-02 14:43:26",
+      "updated_at": "2026-01-04 04:45:34"
+    },
+    {
+      "word": "discuss",
+      "meaning": "토론하다",
+      "level": 1,
+      "tags": [
+        "exam"
+      ],
+      "favorite": false,
+      "correct_count": 2,
+      "wrong_count": 2,
+      "created_at": "2026-01-07 22:35:41",
+      "updated_at": "2026-01-08 04:46:56"
+    },
+    {
+      "word": "effect",
+      "meaning": "효과",
+      "level": 2,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 1,
+      "wrong_count": 4,
+      "created_at": "2026-01-06 07:26:38",
+      "updated_at": "2026-01-10 06:59:06"
+    },
+    {
+      "word": "enable",
+      "meaning": "가능하게 하다",
+      "level": 3,
+      "tags": [
+        "school"
+      ],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 2,
+      "created_at": "2026-01-09 07:21:28",
+      "updated_at": "2026-01-09 22:25:55"
+    },
+    {
+      "word": "encourage",
+      "meaning": "격려하다",
+      "level": 3,
+      "tags": [],
+      "favorite": true,
+      "correct_count": 4,
+      "wrong_count": 4,
+      "created_at": "2026-01-08 07:21:33",
+      "updated_at": "2026-01-10 05:47:02"
+    },
+    {
+      "word": "environment",
+      "meaning": "환경",
+      "level": 2,
+      "tags": [
+        "daily"
+      ],
+      "favorite": false,
+      "correct_count": 1,
+      "wrong_count": 1,
+      "created_at": "2026-01-05 04:25:55",
+      "updated_at": "2026-01-12 02:22:23"
+    },
+    {
+      "word": "evidence",
+      "meaning": "증거",
+      "level": 3,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 3,
+      "wrong_count": 4,
+      "created_at": "2026-01-10 12:28:05",
+      "updated_at": "2026-01-10 12:28:05"
+    },
+    {
+      "word": "expect",
+      "meaning": "기대하다",
+      "level": 1,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 1,
+      "wrong_count": 1,
+      "created_at": "2026-01-04 05:31:36",
+      "updated_at": "2026-01-04 05:31:36"
+    },
+    {
+      "word": "explain",
+      "meaning": "설명하다",
+      "level": 1,
+      "tags": [],
+      "favorite": true,
+      "correct_count": 2,
+      "wrong_count": 2,
+      "created_at": "2026-01-09 04:08:22",
+      "updated_at": "2026-01-12 02:22:23"
+    },
+    {
+      "word": "focus",
+      "meaning": "집중하다; 초점",
+      "level": 2,
+      "tags": [
+        "daily"
+      ],
+      "favorite": true,
+      "correct_count": 5,
+      "wrong_count": 1,
+      "created_at": "2026-01-06 08:31:57",
+      "updated_at": "2026-01-12 02:22:20"
+    },
+    {
+      "word": "frequency",
+      "meaning": "빈도",
+      "level": 3,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 5,
+      "wrong_count": 4,
+      "created_at": "2026-01-06 06:27:24",
+      "updated_at": "2026-01-10 20:31:54"
+    },
+    {
+      "word": "generous",
+      "meaning": "관대한",
+      "level": 2,
+      "tags": [
+        "school"
+      ],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 1,
+      "created_at": "2026-01-11 19:39:32",
+      "updated_at": "2026-01-11 19:39:32"
+    },
+    {
+      "word": "improve",
+      "meaning": "개선하다",
+      "level": 1,
+      "tags": [
+        "exam",
+        "school"
+      ],
+      "favorite": false,
+      "correct_count": 2,
+      "wrong_count": 0,
+      "created_at": "2026-01-05 23:02:41",
+      "updated_at": "2026-01-07 21:54:01"
+    },
+    {
+      "word": "include",
+      "meaning": "포함하다",
+      "level": 2,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 2,
+      "wrong_count": 2,
+      "created_at": "2026-01-01 14:40:51",
+      "updated_at": "2026-01-12 02:17:19"
+    },
+    {
+      "word": "increase",
+      "meaning": "증가하다; 증가",
+      "level": 1,
+      "tags": [],
+      "favorite": true,
+      "correct_count": 5,
+      "wrong_count": 3,
+      "created_at": "2026-01-07 14:49:51",
+      "updated_at": "2026-01-12 02:17:18"
+    },
+    {
+      "word": "influence",
+      "meaning": "영향; 영향을 주다",
+      "level": 3,
+      "tags": [
+        "daily"
+      ],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 3,
+      "created_at": "2026-01-09 07:11:07",
+      "updated_at": "2026-01-12 01:23:21"
+    },
+    {
+      "word": "introduce",
+      "meaning": "소개하다",
+      "level": 1,
+      "tags": [],
+      "favorite": true,
+      "correct_count": 1,
+      "wrong_count": 5,
+      "created_at": "2026-01-02 16:59:44",
+      "updated_at": "2026-01-12 02:17:19"
+    },
+    {
+      "word": "manage",
+      "meaning": "관리하다",
+      "level": 3,
+      "tags": [
+        "school"
+      ],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 0,
+      "created_at": "2026-01-06 02:09:41",
+      "updated_at": "2026-01-09 09:10:56"
+    },
+    {
+      "word": "material",
+      "meaning": "재료; 물질",
+      "level": 3,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 4,
+      "wrong_count": 6,
+      "created_at": "2026-01-04 20:36:20",
+      "updated_at": "2026-01-12 02:22:23"
+    },
+    {
+      "word": "method",
+      "meaning": "방법",
+      "level": 2,
+      "tags": [
+        "daily",
+        "school"
+      ],
+      "favorite": false,
+      "correct_count": 5,
+      "wrong_count": 1,
+      "created_at": "2026-01-11 19:11:32",
+      "updated_at": "2026-01-11 23:11:45"
+    },
+    {
+      "word": "notice",
+      "meaning": "알아차리다; 공지",
+      "level": 2,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 1,
+      "wrong_count": 2,
+      "created_at": "2026-01-02 19:50:10",
+      "updated_at": "2026-01-11 08:07:33"
+    },
+    {
+      "word": "opinion",
+      "meaning": "의견",
+      "level": 1,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 1,
+      "created_at": "2026-01-02 11:43:44",
+      "updated_at": "2026-01-12 02:17:18"
+    },
+    {
+      "word": "prepare",
+      "meaning": "준비하다",
+      "level": 2,
+      "tags": [
+        "exam"
+      ],
+      "favorite": true,
+      "correct_count": 0,
+      "wrong_count": 1,
+      "created_at": "2026-01-08 06:02:37",
+      "updated_at": "2026-01-10 06:48:56"
+    },
+    {
+      "word": "prevent",
+      "meaning": "막다, 예방하다",
+      "level": 2,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 1,
+      "wrong_count": 2,
+      "created_at": "2026-01-10 01:00:06",
+      "updated_at": "2026-01-10 01:00:06"
+    },
+    {
+      "word": "process",
+      "meaning": "과정",
+      "level": 3,
+      "tags": [
+        "school"
+      ],
+      "favorite": true,
+      "correct_count": 3,
+      "wrong_count": 5,
+      "created_at": "2026-01-07 01:28:25",
+      "updated_at": "2026-01-11 07:45:39"
+    },
+    {
+      "word": "provide",
+      "meaning": "제공하다",
+      "level": 3,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 2,
+      "created_at": "2026-01-04 21:00:24",
+      "updated_at": "2026-01-09 12:58:35"
+    },
+    {
+      "word": "depend",
+      "meaning": "의존하다",
+      "level": 1,
+      "tags": [
+        "daily"
+      ],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 0,
+      "created_at": "2026-01-12 02:09:58",
+      "updated_at": "2026-01-12 02:23:02"
+    },
+    {
+      "word": "append",
+      "meaning": "더하다",
+      "level": 2,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 0,
+      "created_at": "2026-01-12 02:22:45",
+      "updated_at": "2026-01-12 02:22:45"
+    },
+    {
+      "word": "contribution",
+      "meaning": "기여",
+      "level": 2,
+      "tags": [],
+      "favorite": false,
+      "correct_count": 0,
+      "wrong_count": 0,
+      "created_at": "2026-01-12 02:29:27",
+      "updated_at": "2026-01-12 02:29:27"
+    }
+  ]
+}
